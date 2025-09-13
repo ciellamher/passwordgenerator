@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <div class="lock-icon">🔒</div>
+                <h1>PASSWORD GENERATOR</h1>
+                <p>Create strong and secure passwords to keep your account safe online.</p>
+            </div>
+
+            <div class="password-section">
+                <div class="password-input-container">
+                    <input type="text" id="passwordOutput" placeholder="Strong" readonly>
+                    <button id="copyBtn" class="copy-btn">Copy</button>
+                </div>
+            </div>
+
+            <div class="controls">
+                <div class="length-control">
+                    <label>Password Length: <span id="lengthValue">8</span></label>
+                    <input type="range" id="lengthSlider" min="4" max="50" value="8" class="slider">
+                </div>
+
+                <div class="options">
+                    <div class="option">
+                        <label>
+                            <input type="checkbox" id="uppercase" checked>
+                            <span class="checkmark"></span>
+                            Uppercase
+                        </label>
+                    </div>
+                    <div class="option">
+                        <label>
+                            <input type="checkbox" id="lowercase" checked>
+                            <span class="checkmark"></span>
+                            Lowercase
+                        </label>
+                    </div>
+                    <div class="option">
+                        <label>
+                            <input type="checkbox" id="specialChars" checked>
+                            <span class="checkmark"></span>
+                            Special Characters
+                        </label>
+                    </div>
+                    <div class="option">
+                        <label>
+                            <input type="checkbox" id="numbers" checked>
+                            <span class="checkmark"></span>
+                            Numbers
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
